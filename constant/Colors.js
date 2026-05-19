@@ -17,7 +17,7 @@ export const Colors = {
     background: "#e0dfe8",
     navBackground: "#e8e7ef",
     iconColor: "#686477",
-    iconColorFocused: "#201e2b",
+    iconColorFocused: "#f0910c",
     uiBackground: "#d6d5e1",
   },
 };
